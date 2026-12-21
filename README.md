@@ -1,7 +1,7 @@
-# Early Photography in Asia
+# Photography in Asia, 1840-1940
 
 ## Description
-The Early Photography in Asia Collection showcases original photographs taken in Asia dating between 1860 and 1940 from a variety of collections in the Libraries’ Rare and Distinctive Collections. With few exceptions, the images in this collection were taken by people affiliated with the colonial state including Western tourists, colonists, and government officials, who often controlled much of the photography infrastructure in these locations. Therefore, although important documentary evidence of life across Asia, it is important to view these images with a critical eye and consider how these photographs may reinforce orientalist and colonial ideologies and contribute to an “othering” of local people.
+The Photography in Asia, 1840-1940 Collection showcases original photographs taken in Asia dating between 1840 and 1940 from a variety of collections in the Libraries’ Rare and Distinctive Collections. With few exceptions, the images in this collection were taken by people affiliated with the colonial state including Western tourists, colonists, and government officials, who often controlled much of the photography infrastructure in these locations. Therefore, although important documentary evidence of life across Asia, it is important to view these images with a critical eye and consider how these photographs may reinforce orientalist and colonial ideologies and contribute to an “othering” of local people.
 
 Permanent address to digital collection: [https://doi.org/10.25810/1dh0-cx34](https://doi.org/10.25810/1dh0-cx34).<br /> 
 Please use the same link when sharing or citing the collection.
