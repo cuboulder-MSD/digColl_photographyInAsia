@@ -9,7 +9,7 @@ Please use the same link when sharing or citing the collection.
 ## Metadata
 
 ### Collection Name
-Name of the collection: Early Photography of Asia
+Name of the collection: Photography in Asia, 1840-1940
 
 ### Title
 Title derived from original captions on the work by the creator. If the original title is not available titles are created by the cataloger.
